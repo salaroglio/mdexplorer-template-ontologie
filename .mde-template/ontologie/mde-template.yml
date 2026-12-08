@@ -30,4 +30,4 @@ agent_city:
     - { role: Responsabile del dominio, description: "approva le domande di competenza e decide se l'ontologia è accettata", agents: [ontologie-analista] }
     - { role: Ontologo, description: "approva schema, regole, esempi e verifica", agents: [ontologie-ontologist, ontologie-populator, ontologie-verificatore] }
   workflows:
-    - .mde-template/ontologie/workflows/ontologia.md
+    - .mde-template/ontologie/workflows/ontologia.workflow.md

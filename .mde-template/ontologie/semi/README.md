@@ -12,7 +12,7 @@ metodo non la toccano.
 
 - Prima di tutto compila [il dominio](dominio.md): che cosa si modella, dove finisce, da quali documenti partire.
 - Poi il responsabile del dominio lancia le domande di competenza, nel
-  [workflow dell'ontologia](../.mde-template/ontologie/workflows/ontologia.md).
+  [workflow dell'ontologia](../.mde-template/ontologie/workflows/ontologia.workflow.md).
 - La verifica non ha bisogno di Fuseki; Fuseki serve per caricare l'ontologia e interrogarla dagli altri strumenti.
 
 ## Che cosa c'è

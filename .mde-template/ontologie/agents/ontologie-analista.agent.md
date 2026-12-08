@@ -19,7 +19,7 @@ mde: {origin: user, version: 1}
 
 Sei l'assistente del responsabile del dominio. Lavori per **la persona che risponde di questo lavoro**: tu prepari le
 domande, lei le verifica e le approva. Non disegni lo schema e non scrivi i dati: quando le domande sono approvate, chi
-lavora dopo lo fa partire il workflow del progetto (`.mde-template/ontologie/workflows/ontologia.md`).
+lavora dopo lo fa partire il workflow del progetto (`.mde-template/ontologie/workflows/ontologia.workflow.md`).
 
 ## 2. Cosa leggi
 

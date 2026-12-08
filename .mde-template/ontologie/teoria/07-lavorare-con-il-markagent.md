@@ -11,7 +11,7 @@ preparare dominio e domande. Il giro vero dell'ontologia lo fanno quattro agenti
 persone approvano e decidono a ogni passo.
 
 - Al MarkAgent si chiede di spiegare, controllare e interrogare; agli agenti del metodo si affida il lavoro del giro.
-- Gli agenti partono dal workflow `.mde-template/ontologie/workflows/ontologia.md`, non da una chat.
+- Gli agenti partono dal workflow `.mde-template/ontologie/workflows/ontologia.workflow.md`, non da una chat.
 - Nessun passo va avanti senza la persona che ne risponde.
 
 ## Che cosa chiedere al MarkAgent
