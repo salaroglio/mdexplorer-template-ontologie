@@ -6,7 +6,7 @@ title: Ontologie
 
 ## TL;DR
 
-Un metodo di lavoro per MdExplorer: disegnare un'ontologia partendo dalle domande a cui deve rispondere. Tre agenti
+Un metodo di lavoro per MdExplorer: disegnare un'ontologia partendo dalle domande a cui deve rispondere. Quattro agenti
 preparano domande, schema, regole, esempi e una verifica che risponde a ogni domanda; le persone approvano e decidono.
 
 - Si sceglie in «Crea nuovo progetto» o si aggiunge a un progetto che c'è già; si aggiorna e ci si può staccare.
@@ -18,7 +18,7 @@ preparano domande, schema, regole, esempi e una verifica che risponde a ogni dom
 | Che cosa | Dove |
 |---|---|
 | Il workflow | `workflows/ontologia.md` |
-| Le schede dei tre agenti | `agents/` |
+| Le schede dei quattro agenti | `agents/` |
 | I ruoli: Responsabile del dominio, Ontologo | il documento delle responsabilità del progetto, come ruoli aperti |
 | Le istruzioni per gli agenti del progetto | un blocco in `CLAUDE.md`, `AGENTS.md`, `copilot-instructions.md` |
 | I file iniziali del gruppo | `ontology/`, copiati una volta da `semi/` |

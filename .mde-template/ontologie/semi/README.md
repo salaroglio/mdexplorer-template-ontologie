@@ -21,8 +21,8 @@ metodo non la toccano.
 |---|---|---|
 | `dominio.md` | il dominio e i documenti da cui partire | il gruppo |
 | `domande.md` | le domande di competenza, con la risposta attesa | l'agente analista |
-| `TBox/` | lo schema: classi e proprietà | l'agente ontologo |
-| `Shapes/` | le regole SHACL | l'agente ontologo |
-| `queries/` | una query SPARQL per domanda | l'agente ontologo |
-| `ABox/` | gli esempi: le istanze | l'agente ontologo |
+| `TBox/` | lo schema: classi e proprietà | l'agente dello schema |
+| `Shapes/` | le regole SHACL | l'agente dello schema |
+| `queries/` | una query SPARQL per domanda | l'agente dello schema |
+| `ABox/` | gli esempi: le istanze | l'agente degli esempi |
 | `verifica.md` | il rapporto: ogni domanda con la sua risposta | l'agente verificatore |

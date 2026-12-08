@@ -93,7 +93,7 @@ Mai togliere una regola solo per far passare la verifica: la regola esiste perch
 | `ontology/Shapes/<strato>.shapes.ttl` | le regole dello strato con lo stesso nome in `TBox/` |
 | `ontology/Shapes/<strato>.shapes.md` | descrizione, il file incluso, come caricarlo e validare |
 
-Le regole le scrive l'agente `ontologie-ontologo` insieme allo schema; le approva l'ontologo.
+Le regole le scrive l'agente `ontologie-ontologist` insieme allo schema; le approva l'ontologo.
 
 ## Errori frequenti
 

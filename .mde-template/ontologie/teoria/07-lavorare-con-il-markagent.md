@@ -7,7 +7,7 @@ title: Lavorare con il MarkAgent
 ## TL;DR
 
 Il MarkAgent è l'assistente con cui si parla in MdExplorer: spiega la teoria, controlla i file con `rdf_check`, aiuta a
-preparare dominio e domande. Il giro vero dell'ontologia lo fanno tre agenti del metodo, ognuno con il suo compito, e le
+preparare dominio e domande. Il giro vero dell'ontologia lo fanno quattro agenti del metodo, ognuno con un lavoro solo, e le
 persone approvano e decidono a ogni passo.
 
 - Al MarkAgent si chiede di spiegare, controllare e interrogare; agli agenti del metodo si affida il lavoro del giro.
@@ -35,7 +35,8 @@ MarkAgent di proporlo.
 | Agente | Che cosa fa | Che cosa scrive |
 |---|---|---|
 | `ontologie-analista` | legge il dominio e scrive le domande di competenza, con risposta attesa e fonte | `ontology/domande.md` |
-| `ontologie-ontologo` | dalle domande approvate disegna schema, regole e una query per domanda; poi gli esempi | `ontology/TBox/`, `ontology/Shapes/`, `ontology/queries/`, `ontology/ABox/` |
+| `ontologie-ontologist` | dalle domande approvate disegna schema, regole e una query per domanda | `ontology/TBox/`, `ontology/Shapes/`, `ontology/queries/` |
+| `ontologie-populator` | con lo schema approvato scrive gli esempi presi dai documenti | `ontology/ABox/` |
 | `ontologie-verificatore` | con `rdf_check` controlla tutto e confronta ogni risposta con quella attesa | `ontology/verifica.md` |
 
 Ogni agente scrive solo i suoi file e manda alla persona un messaggio breve con il percorso del risultato. Non scrive
@@ -46,8 +47,8 @@ i file degli altri e non fa partire gli altri agenti: è il workflow che li coll
 | Passo | Chi lavora | Chi approva |
 |---|---|---|
 | Domande di competenza | `ontologie-analista` | il responsabile del dominio |
-| Schema, regole e query | `ontologie-ontologo` | l'ontologo |
-| Esempi | `ontologie-ontologo` | l'ontologo |
+| Schema, regole e query | `ontologie-ontologist` | l'ontologo |
+| Esempi | `ontologie-populator` | l'ontologo |
 | Verifica | `ontologie-verificatore` | l'ontologo |
 | Accetta l'ontologia | il responsabile del dominio | — |
 
@@ -61,7 +62,8 @@ rifiuto e riprova tenendone conto.
 
 1. Accendi Fuseki per il progetto, se vuoi caricare l'ontologia, e riapri il progetto (vedi [Fuseki in MdExplorer](06-fuseki-in-mdexplorer.md)).
 2. Compila `ontology/dominio.md`: finché dice «da compilare», l'agente analista si ferma e lo chiede.
-3. Il responsabile del dominio lancia «Domande di competenza» dal workflow.
+3. Avvia il workflow «Ontologia» (l'icona accanto al suo documento, o «Avvia un workflow» nella posta degli agenti) e
+   indica il documento del dominio; le domande di competenza arrivano al responsabile del dominio, che le avvia.
 4. A ogni passo, leggi il risultato, correggilo se serve nella copia dell'agente, poi approva o rifiuta con il motivo.
 
 ## Che cosa guardare quando approvi
