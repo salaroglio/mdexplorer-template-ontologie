@@ -21,8 +21,8 @@ updates do not touch it.
 |---|---|---|
 | `domain.md` | the domain and the documents to start from | the group |
 | `questions.md` | the competency questions, with the expected answer | the analyst agent |
-| `TBox/` | the schema: classes and properties | the ontologist agent |
-| `Shapes/` | the SHACL rules | the ontologist agent |
-| `queries/` | one SPARQL query per question | the ontologist agent |
-| `ABox/` | the examples: the instances | the ontologist agent |
+| `TBox/` | the schema: classes and properties | the schema agent |
+| `Shapes/` | the SHACL rules | the schema agent |
+| `queries/` | one SPARQL query per question | the schema agent |
+| `ABox/` | the examples: the instances | the examples agent |
 | `verification.md` | the report: every question with its answer | the checker agent |

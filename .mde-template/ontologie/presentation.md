@@ -52,14 +52,14 @@ and check it before accepting it.
 | Domain owner | approves the questions and accepts the ontology |
 | Ontologist | approves schema, rules, examples and check |
 
-Three agents prepare (analyst, ontologist, checker), **the people approve and decide**.
+Four agents prepare (analyst, schema, examples, checker), **the people approve and decide**.
 
 ---
 
 ## <img class="mde-icona" src="/mde-space/icone/base.svg" alt=""> What you find in the project
 
 - `ontology/`: the domain to describe and the folders of schema, examples, rules and queries
-- three agents and their roles, nobody's yet
+- four agents and their roles, nobody's yet
 - the competency-questions skill; the check uses MdExplorer's `rdf_check`
 - **with the example**: the ontology of the Nordica Crediti tender, done and checked (invented data)
 
