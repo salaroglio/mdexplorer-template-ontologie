@@ -12,7 +12,7 @@ updates do not touch it.
 
 - First of all fill in [the domain](domain.md): what is modelled, where it ends, which documents to start from.
 - Then the domain owner starts the competency questions, in the
-  [ontology workflow](../.mde-template/ontologie/workflows/ontology.md).
+  [ontology workflow](../.mde-template/ontologie/workflows/ontology.workflow.md).
 - The check does not need Fuseki; Fuseki is for loading the ontology and querying it from the other tools.
 
 ## What is here

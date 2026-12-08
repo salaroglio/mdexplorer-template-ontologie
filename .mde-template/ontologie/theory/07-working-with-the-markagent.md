@@ -11,7 +11,7 @@ helps prepare the domain and the questions. The real round of the ontology is do
 with one job, and the people approve and decide at every step.
 
 - You ask the MarkAgent to explain, check and quiz you; you entrust the round's work to the method's agents.
-- The agents start from the workflow `.mde-template/ontologie/workflows/ontology.md`, not from a chat.
+- The agents start from the workflow `.mde-template/ontologie/workflows/ontology.workflow.md`, not from a chat.
 - No step goes on without the person who answers for it.
 
 ## What to ask the MarkAgent
