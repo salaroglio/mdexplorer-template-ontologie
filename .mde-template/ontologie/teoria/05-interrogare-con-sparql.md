@@ -92,7 +92,7 @@ aperto: `false` vuol dire «non risulta», non «è falso». Se la risposta atte
 | prima riga: `# c1 — la domanda` | chi apre il file sa che cosa chiede |
 | solo le parole dello schema | una query che usa una proprietà non dichiarata è un errore dello schema o della query |
 
-Le query le scrive l'agente `ontologie-ontologo` insieme allo schema: sono il modo più rapido per accorgersi che allo
+Le query le scrive l'agente `ontologie-ontologist` insieme allo schema: sono il modo più rapido per accorgersi che allo
 schema manca qualcosa. Se una domanda non si riesce a scrivere come query, lo schema non basta a rispondere.
 
 ## La verifica con `rdf_check`

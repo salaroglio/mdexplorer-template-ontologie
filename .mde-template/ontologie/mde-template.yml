@@ -3,9 +3,9 @@ id: ontologie
 kind: method
 title: Ontologie
 description: "Disegnare un'ontologia partendo dalle domande a cui deve rispondere: schema, regole ed esempi, verificati prima di accettarla."
-version: 2.0.0
+version: 3.0.0
 requires:
-  mde: 2026.10.21.2
+  mde: 2026.12.06.14
   features: [fuseki]
 languages:
   it: { structure: main, example: esempio }
@@ -42,6 +42,6 @@ skills:
 agent_city:
   roles:
     - { role: Responsabile del dominio, description: "approva le domande di competenza e decide se l'ontologia è accettata", agents: [ontologie-analista] }
-    - { role: Ontologo, description: "approva schema, regole, esempi e verifica", agents: [ontologie-ontologo, ontologie-verificatore] }
+    - { role: Ontologo, description: "approva schema, regole, esempi e verifica", agents: [ontologie-ontologist, ontologie-populator, ontologie-verificatore] }
   workflows:
     - .mde-template/ontologie/workflows/ontologia.md

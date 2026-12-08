@@ -1,29 +1,33 @@
 {
-  "mde_workflow": 3,
+  "mde_workflow": 4,
   "title": "Ontologia: dalle domande all'accettazione",
   "description": "Le domande a cui l'ontologia deve rispondere, lo schema con le sue regole, gli esempi, la verifica e la decisione del responsabile del dominio.",
+  "variables": {
+    "dominio": {
+      "description": "il documento del dominio: che cos'è, dove finisce, e i documenti da cui partire",
+      "from": "launch",
+      "type": "file",
+      "default": "ontology/dominio.md"
+    }
+  },
   "steps": [
     {
       "id": "domande",
       "agent": "ontologie-analista",
-      "skill": "domande-di-competenza",
       "title": "Domande di competenza",
       "trigger": {
         "launch": true
-      },
-      "start": "manual"
+      }
     },
     {
       "id": "schema",
-      "agent": "ontologie-ontologo",
-      "skill": "schema",
+      "agent": "ontologie-ontologist",
       "title": "Schema, regole e query",
       "trigger": {
         "after": [
           "domande"
         ]
       },
-      "start": "ask-owner",
       "inputs": {
         "domande": {
           "from": "domande.domande"
@@ -32,15 +36,13 @@
     },
     {
       "id": "esempi",
-      "agent": "ontologie-ontologo",
-      "skill": "esempi",
+      "agent": "ontologie-populator",
       "title": "Esempi",
       "trigger": {
         "after": [
           "schema"
         ]
       },
-      "start": "auto",
       "inputs": {
         "domande": {
           "from": "domande.domande"
@@ -53,14 +55,12 @@
     {
       "id": "verifica",
       "agent": "ontologie-verificatore",
-      "skill": "verifica",
       "title": "Verifica",
       "trigger": {
         "after": [
           "esempi"
         ]
       },
-      "start": "auto",
       "inputs": {
         "domande": {
           "from": "domande.domande"

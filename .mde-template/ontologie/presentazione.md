@@ -50,14 +50,14 @@ e verificarla prima di accettarla.
 | Responsabile del dominio | approva le domande e accetta l'ontologia |
 | Ontologo | approva schema, regole, esempi e verifica |
 
-Tre agenti preparano (analista, ontologo, verificatore), **le persone approvano e decidono**.
+Quattro agenti preparano (analista, schema, esempi, verificatore), **le persone approvano e decidono**.
 
 ---
 
 ## <img class="mde-icona" src="/mde-space/icone/base.svg" alt=""> Che cosa trovi nel progetto
 
 - `ontology/`: il dominio da descrivere e le cartelle di schema, esempi, regole e query
-- tre agenti e i loro ruoli, ancora senza nome
+- quattro agenti e i loro ruoli, ancora senza nome
 - la skill delle domande di competenza; la verifica usa `rdf_check` di MdExplorer
 - **con l'esempio**: l'ontologia della gara di Nordica Crediti, già fatta e verificata (dati inventati)
 
