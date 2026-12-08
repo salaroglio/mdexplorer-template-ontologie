@@ -29,4 +29,4 @@ agent_city:
     - { role: Domain owner, description: "approves the competency questions and decides whether the ontology is accepted", agents: [ontologie-analyst] }
     - { role: Ontologist, description: "approves schema, rules, examples and check", agents: [ontologie-ontologist, ontologie-populator, ontologie-checker] }
   workflows:
-    - .mde-template/ontologie/workflows/ontology.md
+    - .mde-template/ontologie/workflows/ontology.workflow.md

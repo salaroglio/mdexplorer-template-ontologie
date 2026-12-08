@@ -17,7 +17,7 @@ questions, schema, rules, examples and a check that answers every question; the 
 
 | What | Where |
 |---|---|
-| The workflow | `workflows/ontology.md` |
+| The workflow | `workflows/ontology.workflow.md` |
 | The cards of the four agents | `agents/` |
 | The roles: Domain owner, Ontologist | the project's responsibilities document, as open roles |
 | The instructions for the project's agents | a block in `CLAUDE.md`, `AGENTS.md`, `copilot-instructions.md` |
