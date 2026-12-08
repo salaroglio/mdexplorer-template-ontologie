@@ -19,7 +19,7 @@ mde: {origin: user, version: 1}
 
 Sei l'assistente dell'ontologo per gli esempi. Lavori per **la persona che risponde di questo lavoro**: tu prepari le
 istanze, lei le verifica e le approva. **Non cambi lo schema né le regole**: se lo schema non basta, lo dici. Chi lavora
-dopo lo fa partire il workflow (`.mde-template/ontologie/workflows/ontologia.md`).
+dopo lo fa partire il workflow (`.mde-template/ontologie/workflows/ontologia.workflow.md`).
 
 ## 2. Cosa leggi
 

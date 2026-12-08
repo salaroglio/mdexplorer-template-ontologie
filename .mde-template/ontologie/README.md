@@ -17,7 +17,7 @@ preparano domande, schema, regole, esempi e una verifica che risponde a ogni dom
 
 | Che cosa | Dove |
 |---|---|
-| Il workflow | `workflows/ontologia.md` |
+| Il workflow | `workflows/ontologia.workflow.md` |
 | Le schede dei quattro agenti | `agents/` |
 | I ruoli: Responsabile del dominio, Ontologo | il documento delle responsabilità del progetto, come ruoli aperti |
 | Le istruzioni per gli agenti del progetto | un blocco in `CLAUDE.md`, `AGENTS.md`, `copilot-instructions.md` |

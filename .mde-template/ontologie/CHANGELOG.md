@@ -2,6 +2,7 @@
 
 ## 3.0.0 — 2026-12-08
 - ⚠️ incompatibile: il workflow è nella forma nuova (versione 4) e chiede MdExplorer 2026.12.06.14 o più nuovo. Il giro comincia avviando il workflow, con il documento del dominio; ogni agente fa un lavoro solo, con il suo prompt. L'agente `ontologie-ontologo` non c'è più: lo schema lo fa `ontologie-ontologist`, gli esempi `ontologie-populator`. Cosa fare: aggiorna MdExplorer prima del template; dai di nuovo fiducia agli agenti, e prendi «È mio» per il nuovo `ontologie-populator` nel documento delle responsabilità. I giri aperti con la versione 2 finiscono con quella.
+- Il documento del workflow si chiama ora `ontologia.workflow.md`, come il suo JSON: nell'albero ha accanto l'icona per avviarlo. Un progetto con la versione 2 va ricreato, o il percorso va corretto a mano in `.development.yml`.
 
 ## 2.0.0 — 2026-10-21
 - ⚠️ incompatibile: il template è nel formato 2 e chiede MdExplorer 2026.10.21.2 o più nuovo. Agenti, ruoli e workflow arrivano solo con la città degli agenti accesa; le skill stanno nella cartella del template e MDE le copia in .claude/skills/. Cosa fare: aggiorna MdExplorer prima di aggiornare il template; senza la città, accendila dalle impostazioni del progetto per avere gli agenti.
