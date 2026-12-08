@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 3.0.0 — 2026-12-08
+- ⚠️ incompatible: the workflow is in the new form (version 4) and needs MdExplorer 2026.12.06.14 or newer. The round starts by starting the workflow, with the domain document; each agent does one job, with its own prompt. The ontologist agent now does only the schema; the examples are done by the new `ontologie-populator`. What to do: update MdExplorer before the template; trust the agents again, and take «It's mine» for the new `ontologie-populator` in the responsibilities document. Rounds opened with version 2 finish with it.
+
 ## 2.0.0 — 2026-10-21
 - ⚠️ incompatible: the template is in format 2 and needs MdExplorer 2026.10.21.2 or newer. Agents, roles and workflows arrive only with the agent city turned on; the skills live in the template's folder and MDE copies them into .claude/skills/. What to do: update MdExplorer before updating the template; without the city, turn it on from the project settings to get the agents.
 

@@ -6,7 +6,7 @@ title: Ontologies
 
 ## TL;DR
 
-A working method for MdExplorer: design an ontology starting from the questions it must answer. Three agents prepare
+A working method for MdExplorer: design an ontology starting from the questions it must answer. Four agents prepare
 questions, schema, rules, examples and a check that answers every question; the people approve and decide.
 
 - It is chosen in «Create new project» or added to an existing project; it can be updated and detached.
@@ -18,7 +18,7 @@ questions, schema, rules, examples and a check that answers every question; the 
 | What | Where |
 |---|---|
 | The workflow | `workflows/ontology.md` |
-| The cards of the three agents | `agents/` |
+| The cards of the four agents | `agents/` |
 | The roles: Domain owner, Ontologist | the project's responsibilities document, as open roles |
 | The instructions for the project's agents | a block in `CLAUDE.md`, `AGENTS.md`, `copilot-instructions.md` |
 | The group's starting files | `ontology/`, copied once from `seeds/` |

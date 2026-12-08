@@ -1,29 +1,33 @@
 {
-  "mde_workflow": 3,
+  "mde_workflow": 4,
   "title": "Ontology: from the questions to the acceptance",
   "description": "The questions the ontology must answer, the schema with its rules, the examples, the check and the decision of the domain owner.",
+  "variables": {
+    "domain": {
+      "description": "the domain document: what it is, where it ends, and the documents to start from",
+      "from": "launch",
+      "type": "file",
+      "default": "ontology/domain.md"
+    }
+  },
   "steps": [
     {
       "id": "questions",
       "agent": "ontologie-analyst",
-      "skill": "competency-questions",
       "title": "Competency questions",
       "trigger": {
         "launch": true
-      },
-      "start": "manual"
+      }
     },
     {
       "id": "schema",
       "agent": "ontologie-ontologist",
-      "skill": "schema",
       "title": "Schema, rules and queries",
       "trigger": {
         "after": [
           "questions"
         ]
       },
-      "start": "ask-owner",
       "inputs": {
         "questions": {
           "from": "questions.questions"
@@ -32,15 +36,13 @@
     },
     {
       "id": "examples",
-      "agent": "ontologie-ontologist",
-      "skill": "examples",
+      "agent": "ontologie-populator",
       "title": "Examples",
       "trigger": {
         "after": [
           "schema"
         ]
       },
-      "start": "auto",
       "inputs": {
         "questions": {
           "from": "questions.questions"
@@ -53,14 +55,12 @@
     {
       "id": "check",
       "agent": "ontologie-checker",
-      "skill": "check",
       "title": "Check",
       "trigger": {
         "after": [
           "examples"
         ]
       },
-      "start": "auto",
       "inputs": {
         "questions": {
           "from": "questions.questions"

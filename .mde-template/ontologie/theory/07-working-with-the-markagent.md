@@ -7,8 +7,8 @@ title: Working with the MarkAgent
 ## TL;DR
 
 The MarkAgent is the assistant you talk to in MdExplorer: it explains the theory, checks the files with `rdf_check`,
-helps prepare the domain and the questions. The real round of the ontology is done by the method's three agents, each
-with its own task, and the people approve and decide at every step.
+helps prepare the domain and the questions. The real round of the ontology is done by the method's four agents, each
+with one job, and the people approve and decide at every step.
 
 - You ask the MarkAgent to explain, check and quiz you; you entrust the round's work to the method's agents.
 - The agents start from the workflow `.mde-template/ontologie/workflows/ontology.md`, not from a chat.
@@ -35,7 +35,8 @@ asked to offer it.
 | Agent | What it does | What it writes |
 |---|---|---|
 | `ontologie-analyst` | reads the domain and writes the competency questions, with expected answer and source | `ontology/questions.md` |
-| `ontologie-ontologist` | from the approved questions designs schema, rules and one query per question; then the examples | `ontology/TBox/`, `ontology/Shapes/`, `ontology/queries/`, `ontology/ABox/` |
+| `ontologie-ontologist` | from the approved questions designs schema, rules and one query per question | `ontology/TBox/`, `ontology/Shapes/`, `ontology/queries/` |
+| `ontologie-populator` | with the approved schema writes the examples taken from the documents | `ontology/ABox/` |
 | `ontologie-checker` | checks everything with `rdf_check` and compares every answer with the expected one | `ontology/verification.md` |
 
 Every agent writes only its own files and sends the person a short message with the path of the result. It does not
@@ -47,7 +48,7 @@ write the others' files and does not start the other agents: the workflow links 
 |---|---|---|
 | Competency questions | `ontologie-analyst` | the domain owner |
 | Schema, rules and queries | `ontologie-ontologist` | the ontologist |
-| Examples | `ontologie-ontologist` | the ontologist |
+| Examples | `ontologie-populator` | the ontologist |
 | Check | `ontologie-checker` | the ontologist |
 | Accept the ontology | the domain owner | — |
 
@@ -62,7 +63,8 @@ the rejection and tries again taking it into account.
 1. Turn Fuseki on for the project, if you want to load the ontology, and open the project again (see
    [Fuseki in MdExplorer](06-fuseki-in-mdexplorer.md)).
 2. Fill in `ontology/domain.md`: as long as it says «to be filled in», the analyst agent stops and asks for it.
-3. The domain owner starts «Competency questions» from the workflow.
+3. Start the workflow «Ontology» (the icon next to its document, or «Start a workflow» in the agents' mail) and give
+   the domain document; the competency questions reach the domain owner, who starts them.
 4. At every step, read the result, correct it if needed in the agent's copy, then approve or reject with the reason.
 
 ## What to look at when you approve
